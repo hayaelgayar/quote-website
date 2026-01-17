@@ -1,0 +1,24 @@
+h1{
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 80px;
+ text-align: center;
+}
+p{
+        font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    text-align: center;
+}
+button{
+    background-color: #0000ff;
+    color: white;
+ padding: 30px 70px;
+display: block;
+margin: auto;
+ 
+}
+button:hover{
+    background-color: #008000 ;
+}
